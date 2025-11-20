@@ -5,11 +5,13 @@ const Header: React.FC = () => (
     <div className="bg-[#4b2330] text-[#e78547] text-center py-2 text-sm">
       <div className="max-w-7xl mx-auto flex justify-evenly items-center">
         <span className="font-semibold text-2xl mr-1">McGrath</span>
-        <span className="text-sm">Connect with the team today <ArrowRight className="ml-2 w-4 h-4" /></span>
+        <span className="text-sm">
+          Connect with the team today <ArrowRight className="ml-2 w-4 h-4" />
+        </span>
       </div>
     </div>
 
-    <nav className="border-b border-gray-200 shadow-sm bg-white">
+    <nav className="bg-white shadow-sm">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex justify-between items-center">
         <div className="flex items-center space-x-4">
           <button className="text-gray-600 hover:text-gray-900 flex items-center p-2 rounded-lg transition duration-150 ease-in-out">
