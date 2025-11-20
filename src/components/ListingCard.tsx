@@ -1,5 +1,6 @@
 "use client";
 import { Listing } from "@/types/types";
+import { basePath } from "@/utils/utils";
 import {
   ChevronLeft,
   ChevronRight,
@@ -40,7 +41,7 @@ const ListingCard: React.FC<{ listing: Listing }> = ({ listing }) => {
           </span>
           <div className="relative flex-shrink-0">
             <Image
-              src={listing.agent.avatar}
+              src={ basePath + listing.agent.avatar}
               alt={listing.agent.name}
               width={70}
               height={50}
@@ -52,7 +53,7 @@ const ListingCard: React.FC<{ listing: Listing }> = ({ listing }) => {
 
       <div className="relative h-164 overflow-hidden">
         <Image
-          src={listing.images[currentImageIndex]}
+          src={basePath + listing.images[currentImageIndex]}
           alt={`Property view ${currentImageIndex + 1}`}
           fill
           style={{ objectFit: "cover" }}

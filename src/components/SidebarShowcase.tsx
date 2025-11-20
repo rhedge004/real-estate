@@ -2,13 +2,14 @@
 import { ShowcaseItem } from "@/types/types";
 import Image from "next/image";
 import { Bed, Bath, Car, ChevronRight } from "lucide-react";
+import { basePath } from "@/utils/utils";
 
 const SidebarShowcase: React.FC<{ item: ShowcaseItem }> = ({ item }) => (
   <div className="lg:col-span-4 space-y-6">
     <div className="bg-white p-2 m-4 rounded-xl cursor-pointer hover:bg-gray-100 transition shadow-md flex j">
       <div className="flex">
         <Image
-          src={"/binoculars.png"}
+          src={basePath + "/binoculars.png"}
           alt={`Binoculars`}
           width={50}
           height={50}
@@ -33,7 +34,7 @@ const SidebarShowcase: React.FC<{ item: ShowcaseItem }> = ({ item }) => (
         <div>
           <div className="relative mb-4">
             <Image
-              src={"/interior1.png"}
+              src={basePath + "/interior1.png"}
               alt="Showcase property"
               width={500}
               height={500}
@@ -52,13 +53,13 @@ const SidebarShowcase: React.FC<{ item: ShowcaseItem }> = ({ item }) => (
 
           <div className="grid grid-cols-2 gap-1 text-sm text-gray-700 mb-4">
             <Image
-              src={"/interior2.png"}
+              src={basePath + "/interior2.png"}
               alt="Small view 1"
               width={200}
               height={70}
             />
             <Image
-               src={"/interior3.png"}
+               src={basePath + "/interior3.png"}
               alt="Small view 2"
               width={200}
               height={70}
@@ -100,7 +101,7 @@ const SidebarShowcase: React.FC<{ item: ShowcaseItem }> = ({ item }) => (
               </span>
               <div className="relative flex-shrink-0">
                 <Image
-                  src={"/avatar2.png"}
+                  src={basePath + "/avatar2.png"}
                   alt={"qwe"}
                   width={70}
                   height={50}
