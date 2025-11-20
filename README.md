@@ -1,5 +1,5 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
-
+## Live Demo
+URL: [https://rhedge004.github.io/real-estate/](https://rhedge004.github.io/real-estate/)
 ## Getting Started
 
 First, run the development server:

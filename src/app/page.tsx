@@ -81,7 +81,7 @@ const App: React.FC = () => {
       <SearchFilterBar />
 
       <main className="max-w-full mx-auto px-4 sm:px-6 lg:px-65 py-6 bg-gray-100 border-t-2 border-gray-200">
-        <div className="grid grid-cols-1 gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           <ResultListings />
 
           <SidebarShowcase item={MOCK_SHOWCASE} />
